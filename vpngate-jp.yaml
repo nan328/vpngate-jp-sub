@@ -1478,6 +1478,7 @@ proxies:
 proxy-groups:
   - name: "自动切换"
     type: url-test
+    timeout: 15000
     url: "https://1.1.1.1/cdn-cgi/trace"
     expected-status: 200
     interval: 180
